@@ -26,7 +26,7 @@ namespace Acumatica.Default_23_200_001.Model
 		/// <summary>
 		/// <para>DAC Field Name: Description</para>
 		/// <para>DAC: PX.Objects.PR.PREmployeeAttribute</para>
-		/// <para>SQL Type: nvarchar(60)</para>
+		/// <para>SQL Type: nvarchar(255)</para>
 		/// </summary>
 		[DataMember(Name="Name", EmitDefaultValue=false)]
 		public StringValue? Name { get; set; }

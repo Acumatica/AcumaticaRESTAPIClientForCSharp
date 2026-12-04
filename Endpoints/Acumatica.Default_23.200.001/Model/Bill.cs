@@ -136,7 +136,7 @@ namespace Acumatica.Default_23_200_001.Model
 		public DateTimeValue? DueDate { get; set; }
 
 		/// <summary>
-		/// The total amount of taxes associated with the document. (Presented in the currency of the document, see CuryID)
+		/// The total amount of taxes associated with the document. (Presented in the currency of the document, see curyID)
 		/// <para>DAC Field Name: CuryTaxTotal</para>
 		/// <para>DAC: PX.Objects.AP.APInvoice</para>
 		/// <para>Display Name: Tax Total</para>

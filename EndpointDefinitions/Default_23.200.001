@@ -1,12 +1,12 @@
 {
-  "openapi": "3.0.1",
+  "openapi": "3.0.4",
   "info": {
     "title": "Default/23.200.001",
     "version": "4"
   },
   "servers": [
     {
-      "url": "http://bel-u23-nodea.int.adds.acumatica.com:30021/entity/Default/23.200.001"
+      "url": "http://bel-hyp-qa-060.int.adds.acumatica.com:30169/entity/Default/23.200.001"
     }
   ],
   "paths": {
@@ -71859,11 +71859,12 @@
                 "$ref": "#/components/schemas/BooleanValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/AccountCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -71882,14 +71883,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -71928,11 +71922,12 @@
                 "$ref": "#/components/schemas/BooleanValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/AccountDetailsForPeriodInquiryCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -71951,14 +71946,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -72084,11 +72072,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/AccountGroupCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -72107,14 +72096,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -72153,11 +72135,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/AccountSummaryInquiryCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -72176,14 +72159,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -72361,11 +72337,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ActivityCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -72384,14 +72361,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -73480,11 +73450,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/AppointmentCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -73503,14 +73474,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -73668,11 +73632,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/AttributeDefinitionCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -73691,14 +73656,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -74103,11 +74061,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/BigCommerceStoresCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -74126,14 +74085,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -74237,11 +74189,12 @@
                 "$ref": "#/components/schemas/DateTimeValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/BillCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -74287,14 +74240,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -74453,7 +74399,8 @@
           },
           "error": {
             "type": "string",
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
           }
         },
         "nullable": true
@@ -74531,11 +74478,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/BudgetCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -74554,14 +74502,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -74866,11 +74807,12 @@
                 "$ref": "#/components/schemas/BooleanValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/BusinessAccountCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -75045,14 +74987,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -75376,7 +75311,8 @@
           },
           "error": {
             "type": "string",
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
           }
         },
         "nullable": true
@@ -75706,11 +75642,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/CarrierCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -75729,14 +75666,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -75937,11 +75867,12 @@
                 "$ref": "#/components/schemas/GuidValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/CaseCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -75960,14 +75891,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -76120,11 +76044,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/CashSaleCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -76143,14 +76068,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -76391,11 +76309,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ChangeOrderCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -76438,11 +76357,12 @@
                 "$ref": "#/components/schemas/BooleanValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ChangeOrderClassCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -76461,14 +76381,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -76672,14 +76585,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -76830,11 +76736,12 @@
                 "$ref": "#/components/schemas/DateTimeValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/CheckCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -76853,14 +76760,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -77035,11 +76935,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/CompaniesStructureCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -77058,14 +76959,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -77140,11 +77034,12 @@
                 "$ref": "#/components/schemas/DateTimeValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/CompanyFinancialPeriodCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -77163,14 +77058,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -77590,11 +77478,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ContactCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -77613,14 +77502,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -77793,11 +77675,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ContractUsageCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -77816,14 +77699,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -78090,11 +77966,12 @@
                 "$ref": "#/components/schemas/DateTimeValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/CostCodeCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -78113,14 +77990,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -78644,11 +78514,12 @@
                 "$ref": "#/components/schemas/BooleanValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/CurrencyCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -78667,14 +78538,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -78696,7 +78560,8 @@
               },
               "error": {
                 "type": "string",
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -78717,7 +78582,8 @@
               },
               "error": {
                 "type": "string",
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -78738,7 +78604,8 @@
               },
               "error": {
                 "type": "string",
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -78759,7 +78626,8 @@
               },
               "error": {
                 "type": "string",
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -78780,7 +78648,8 @@
               },
               "error": {
                 "type": "string",
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -78800,6 +78669,16 @@
           "propertyName": "type"
         }
       },
+      "CustomFields": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/components/schemas/CustomField"
+          }
+        },
+        "nullable": true
+      },
       "CustomGuidField": {
         "allOf": [
           {
@@ -78815,7 +78694,8 @@
               },
               "error": {
                 "type": "string",
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -78836,7 +78716,8 @@
               },
               "error": {
                 "type": "string",
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -78857,7 +78738,8 @@
               },
               "error": {
                 "type": "string",
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -78878,7 +78760,8 @@
               },
               "error": {
                 "type": "string",
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -78898,7 +78781,8 @@
               },
               "error": {
                 "type": "string",
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -79146,11 +79030,12 @@
                 "$ref": "#/components/schemas/BooleanValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/CustomerCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -79352,11 +79237,12 @@
                 "$ref": "#/components/schemas/DecimalValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/CustomerClassCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -79375,14 +79261,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -79429,14 +79308,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -79561,11 +79433,12 @@
                 "$ref": "#/components/schemas/GuidValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/CustomerLocationCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -79584,14 +79457,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -79648,11 +79514,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/CustomerPaymentMethodCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -79671,14 +79538,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -79728,11 +79588,12 @@
                 "$ref": "#/components/schemas/GuidValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/CustomerPriceClassCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -79751,14 +79612,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -79806,7 +79660,8 @@
           },
           "error": {
             "type": "string",
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
           }
         },
         "nullable": true
@@ -79821,7 +79676,8 @@
           },
           "error": {
             "type": "string",
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
           }
         },
         "nullable": true
@@ -79836,7 +79692,8 @@
           },
           "error": {
             "type": "string",
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
           }
         },
         "nullable": true
@@ -79956,11 +79813,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/DeductionBenefitCodeCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -79979,14 +79837,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -80309,11 +80160,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/DiscountCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -80412,11 +80264,12 @@
                 "$ref": "#/components/schemas/DateTimeValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/DiscountCodeCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -80435,14 +80288,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -80463,14 +80309,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -80593,7 +80432,8 @@
           },
           "error": {
             "type": "string",
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
           }
         },
         "nullable": true
@@ -80856,11 +80696,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/EarningTypeCodeCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -80879,14 +80720,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -80983,11 +80817,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/EmailCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -81017,14 +80852,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -81077,11 +80905,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/EmailProcessingCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -81100,14 +80929,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -81217,11 +81039,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/EmployeeCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -81318,14 +81141,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -81954,11 +81770,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/EmployeePayrollClassCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -81977,14 +81794,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -82186,11 +81996,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/EmployeePayrollSettingsCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -82209,14 +82020,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -82576,33 +82380,29 @@
             "nullable": true
           },
           "custom": {
-            "type": "object",
-            "additionalProperties": {
-              "type": "object",
-              "additionalProperties": {
-                "$ref": "#/components/schemas/CustomField"
-              }
-            },
-            "nullable": true
+            "$ref": "#/components/schemas/CustomFields"
           },
           "error": {
             "type": "string",
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
           },
           "files": {
             "type": "array",
             "items": {
               "$ref": "#/components/schemas/FileLink"
             },
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
           },
           "_links": {
             "type": "object",
             "additionalProperties": {
               "type": "string",
-              "format": "uri"
+              "format": "uriref"
             },
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
           }
         }
       },
@@ -82702,11 +82502,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/EventCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -82761,14 +82562,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -82892,11 +82686,12 @@
                 "$ref": "#/components/schemas/DecimalValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ExpenseClaimCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -82942,14 +82737,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -83186,11 +82974,12 @@
                 "$ref": "#/components/schemas/DecimalValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ExpenseReceiptCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -83209,14 +82998,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -83442,11 +83224,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ExternalCommitmentCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -83465,14 +83248,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -83495,11 +83271,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/FOBPointCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -83518,14 +83295,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -83537,25 +83307,57 @@
         "required": [
           "filename",
           "href",
-          "id"
+          "id",
+          "tags"
         ],
         "type": "object",
         "properties": {
           "id": {
             "type": "string",
-            "format": "uuid"
+            "format": "uuid",
+            "readOnly": true
           },
           "filename": {
-            "type": "string"
+            "type": "string",
+            "readOnly": true
           },
           "href": {
             "type": "string",
-            "format": "uri"
+            "format": "uriref",
+            "readOnly": true
           },
           "comment": {
             "type": "string",
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
+          },
+          "tags": {
+            "required": [
+              "value"
+            ],
+            "type": "object",
+            "properties": {
+              "value": {
+                "$ref": "#/components/schemas/FileTagsList"
+              },
+              "_links": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "format": "uriref"
+                },
+                "nullable": true,
+                "readOnly": true
+              }
+            },
+            "readOnly": true
           }
+        }
+      },
+      "FileTagsList": {
+        "type": "array",
+        "items": {
+          "type": "string"
         }
       },
       "FinancialPeriod": {
@@ -83592,11 +83394,12 @@
                 "$ref": "#/components/schemas/BooleanValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/FinancialPeriodCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -83615,14 +83418,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -83796,11 +83592,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/FinancialYearCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -83819,14 +83616,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -83912,7 +83702,8 @@
           },
           "error": {
             "type": "string",
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
           }
         },
         "nullable": true
@@ -83984,15 +83775,18 @@
           },
           "exceptionMessage": {
             "type": "string",
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
           },
           "exceptionType": {
             "type": "string",
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
           },
           "stackTrace": {
             "type": "string",
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
           },
           "modelState": {
             "type": "object",
@@ -84002,7 +83796,8 @@
                 "type": "string"
               }
             },
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
           }
         },
         "additionalProperties": {
@@ -84030,7 +83825,8 @@
           },
           "error": {
             "type": "string",
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
           }
         },
         "nullable": true
@@ -84078,11 +83874,12 @@
                 "$ref": "#/components/schemas/DecimalValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/InventoryAdjustmentCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -84101,14 +83898,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -84288,11 +84078,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/InventoryAllocationInquiryCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -84311,14 +84102,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -84435,11 +84219,12 @@
                 "$ref": "#/components/schemas/DecimalValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/InventoryIssueCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -84458,14 +84243,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -84670,11 +84448,12 @@
                 "$ref": "#/components/schemas/DateTimeValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/InventoryQuantityAvailableCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -84693,14 +84472,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -84781,11 +84553,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/InventoryReceiptCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -84804,14 +84577,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -84959,11 +84725,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/InventorySummaryInquiryCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -84982,14 +84749,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -85199,11 +84959,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/InvoiceCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -85305,14 +85066,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -85542,11 +85296,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ItemClassCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -85586,14 +85341,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -85653,11 +85401,12 @@
                 "$ref": "#/components/schemas/GuidValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ItemSalesCategoryCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -85676,14 +85425,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -85826,11 +85568,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ItemWarehouseCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -85849,14 +85592,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -85934,11 +85670,12 @@
                 "$ref": "#/components/schemas/DateTimeValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/JournalTransactionCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -85957,14 +85694,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -86116,11 +85846,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/KitAssemblyCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -86175,14 +85906,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -86385,11 +86109,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/KitSpecificationCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -86408,14 +86133,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -86493,11 +86211,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/LaborCostRateCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -86516,14 +86235,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -86791,11 +86503,12 @@
                 "$ref": "#/components/schemas/DateTimeValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/LeadCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -86814,14 +86527,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -86870,11 +86576,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/LedgerCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -86941,14 +86648,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -86988,7 +86688,8 @@
           },
           "error": {
             "type": "string",
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
           }
         },
         "nullable": true
@@ -87027,11 +86728,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/LotSerialClassCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -87050,14 +86752,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -87392,11 +87087,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/NonStockItemCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -87415,14 +87111,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -87657,11 +87346,12 @@
                 "$ref": "#/components/schemas/GuidValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/OpportunityCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -87740,14 +87430,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -88051,11 +87734,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/PTOBankCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -88074,14 +87758,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -88208,11 +87885,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/PayGroupCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -88231,14 +87909,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -88280,11 +87951,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/PayPeriodCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -88303,14 +87975,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -88450,11 +88115,12 @@
                 "$ref": "#/components/schemas/DecimalValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/PaymentCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -88593,14 +88259,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -88714,11 +88373,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/PaymentMethodCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -88797,14 +88457,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -88973,11 +88626,12 @@
                 "$ref": "#/components/schemas/DateTimeValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/PayrollBatchCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -88996,14 +88650,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -89052,11 +88699,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/PayrollUnionLocalCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -89075,14 +88723,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -89109,11 +88750,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/PayrollWCCCodeCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -89132,14 +88774,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -89178,11 +88813,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/PhysicalInventoryCountCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -89201,14 +88837,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -89301,11 +88930,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/PhysicalInventoryReviewCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -89324,14 +88954,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -89564,11 +89187,12 @@
                 "$ref": "#/components/schemas/DecimalValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ProFormaInvoiceCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -89587,14 +89211,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -89894,11 +89511,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ProjectCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -90234,11 +89852,12 @@
                 "$ref": "#/components/schemas/DecimalValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ProjectBudgetCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -90257,14 +89876,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -90285,14 +89897,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -90655,11 +90260,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ProjectTaskCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -90717,14 +90323,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -90887,11 +90486,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ProjectTemplateCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -90910,14 +90510,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -90985,11 +90578,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ProjectTemplateTaskCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -91008,14 +90602,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -91096,11 +90683,12 @@
                 "$ref": "#/components/schemas/DecimalValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ProjectTransactionCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -91119,14 +90707,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -91378,11 +90959,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/PurchaseOrderCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -91401,14 +90983,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -91657,11 +91232,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/PurchaseReceiptCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -91680,14 +91256,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -92713,11 +92282,12 @@
                 "$ref": "#/components/schemas/DecimalValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/SalesInvoiceCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -92863,14 +92433,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -93429,11 +92992,12 @@
                 "$ref": "#/components/schemas/DateTimeValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/SalesOrderCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -93533,14 +93097,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -94158,11 +93715,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/SalesPriceWorksheetCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -94181,14 +93739,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -94245,11 +93796,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/SalesPricesInquiryCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -94268,14 +93820,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -94361,11 +93906,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/SalespersonCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -94384,14 +93930,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -94599,11 +94138,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ServiceOrderCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -94622,14 +94162,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -94748,11 +94281,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ShipViaCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -94771,14 +94305,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -94980,11 +94507,12 @@
                 "$ref": "#/components/schemas/GuidValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ShipmentCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -95003,14 +94531,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -95335,11 +94856,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ShippingBoxCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -95358,14 +94880,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -95539,11 +95054,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ShippingTermCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -95562,14 +95078,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -95622,11 +95131,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ShippingZonesCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -95645,14 +95155,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -95717,11 +95220,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/ShopifyStoreCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -95740,14 +95244,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -95765,7 +95262,8 @@
           },
           "error": {
             "type": "string",
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
           }
         },
         "nullable": true
@@ -96675,11 +96173,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/StockItemCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -96698,14 +96197,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -96969,11 +96461,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/StorageDetailsByLocationInquiryCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -96992,14 +96485,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -97026,11 +96512,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/StorageDetailsInquiryCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -97049,14 +96536,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -97073,7 +96553,8 @@
           },
           "error": {
             "type": "string",
-            "nullable": true
+            "nullable": true,
+            "readOnly": true
           }
         },
         "nullable": true
@@ -97102,11 +96583,12 @@
                 "$ref": "#/components/schemas/IntValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/SubaccountCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -97125,14 +96607,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -97272,11 +96747,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/SubcontractCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -97295,14 +96771,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -97652,11 +97121,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/TaskCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -97675,14 +97145,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -97845,11 +97308,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/TaxCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -97945,11 +97409,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/TaxCategoryCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -97968,14 +97433,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -98059,14 +97517,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -98147,11 +97598,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/TaxReportingSettingsCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -98170,14 +97622,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -98347,11 +97792,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/TaxZoneCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -98385,14 +97831,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -98619,11 +98058,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/TemplateItemsCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -98642,14 +98082,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -98873,11 +98306,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/TimeEntryCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -98896,14 +98330,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -99023,11 +98450,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/TransferOrderCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -99046,14 +98474,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -99282,11 +98703,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/UnionLocalCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -99305,14 +98727,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -99347,11 +98762,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/UnitsOfMeasureCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -99370,14 +98786,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -99708,11 +99117,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/VendorCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -99746,11 +99156,12 @@
                 "$ref": "#/components/schemas/DateTimeValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/VendorClassCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -99769,14 +99180,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -99797,14 +99201,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -99912,11 +99309,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/VendorPriceWorksheetCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -99935,14 +99333,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -100026,11 +99417,12 @@
                 "nullable": true
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/VendorPricesInquiryCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -100049,14 +99441,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -100558,11 +99943,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/WarehouseCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -100581,14 +99967,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -100665,11 +100044,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/WorkCalendarCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -100688,14 +100068,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -100760,11 +100133,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/WorkClassCompensationCodeCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -100783,14 +100157,7 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
@@ -100830,11 +100197,12 @@
                 "$ref": "#/components/schemas/StringValue"
               },
               "_workflowActions": {
-                "type": "object",
-                "additionalProperties": {
-                  "$ref": "#/components/schemas/WorkLocationCustomAction"
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/WorkflowActions"
                 },
-                "nullable": true
+                "nullable": true,
+                "readOnly": true
               }
             }
           }
@@ -100853,20 +100221,33 @@
             "type": "object",
             "properties": {
               "custom": {
-                "type": "object",
-                "additionalProperties": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "$ref": "#/components/schemas/CustomField"
-                  }
-                },
-                "nullable": true
+                "$ref": "#/components/schemas/CustomFields"
               }
             },
             "description": "The parameters of the action.",
             "nullable": true
           }
         }
+      },
+      "WorkflowActions": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "object",
+          "properties": {
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "custom": {
+                  "$ref": "#/components/schemas/CustomFields"
+                }
+              },
+              "nullable": true,
+              "readOnly": true
+            }
+          },
+          "readOnly": true
+        },
+        "readOnly": true
       }
     },
     "responses": {
@@ -100907,7 +100288,7 @@
             "description": "A URL that can be used to obtain the processed entity through the GET HTTP method.",
             "schema": {
               "type": "string",
-              "format": "uri"
+              "format": "uriref"
             }
           }
         }
@@ -100919,7 +100300,7 @@
             "description": "A URL that can be used to check the status of the operation through the GET HTTP method.",
             "schema": {
               "type": "string",
-              "format": "uri"
+              "format": "uriref"
             }
           }
         }
@@ -100970,7 +100351,7 @@
             "description": "A URL that can be used to retrieve the file from the system.",
             "schema": {
               "type": "string",
-              "format": "uri"
+              "format": "uriref"
             }
           }
         }
@@ -101060,7 +100441,7 @@
             "description": "A URL that can be used to check the status of the operation through the GET HTTP method.",
             "schema": {
               "type": "string",
-              "format": "uri"
+              "format": "uriref"
             }
           }
         }
@@ -101285,7 +100666,7 @@
     },
     {
       "name": "DeductionBenefitCode",
-      "description": "Deduction and Benefit Codes (PR101060)"
+      "description": "(PR101060)"
     },
     {
       "name": "Discount",
@@ -101297,7 +100678,7 @@
     },
     {
       "name": "EarningTypeCode",
-      "description": "Earning Type Codes (PR102000)"
+      "description": "(PR102000)"
     },
     {
       "name": "Email",
@@ -101313,11 +100694,11 @@
     },
     {
       "name": "EmployeePayrollClass",
-      "description": "Employee Payroll Class (PR202000)"
+      "description": "(PR202000)"
     },
     {
       "name": "EmployeePayrollSettings",
-      "description": "Employee Payroll Settings (PR203000)"
+      "description": "(PR203000)"
     },
     {
       "name": "Event",
@@ -101425,7 +100806,7 @@
     },
     {
       "name": "PayGroup",
-      "description": "Pay Groups (PR205000)"
+      "description": "(PR205000)"
     },
     {
       "name": "Payment",
@@ -101437,19 +100818,19 @@
     },
     {
       "name": "PayPeriod",
-      "description": "Pay Periods (PR201000)"
+      "description": "(PR201000)"
     },
     {
       "name": "PayrollBatch",
-      "description": "Payroll Batches (PR301000)"
+      "description": "(PR301000)"
     },
     {
       "name": "PayrollUnionLocal",
-      "description": "Union Locals (PR209700)"
+      "description": "(PR209700)"
     },
     {
       "name": "PayrollWCCCode",
-      "description": "Workers' Compensation Codes (PR209800)"
+      "description": "(PR209800)"
     },
     {
       "name": "PhysicalInventoryCount",
@@ -101489,7 +100870,7 @@
     },
     {
       "name": "PTOBank",
-      "description": "PTO Banks (PR204000)"
+      "description": "(PR204000)"
     },
     {
       "name": "PurchaseOrder",
@@ -101537,7 +100918,7 @@
     },
     {
       "name": "ShippingZones",
-      "description": "(CS207510)"
+      "description": "Shipping Zones (CS207510)"
     },
     {
       "name": "ShipVia",
@@ -101589,7 +100970,7 @@
     },
     {
       "name": "TemplateItems",
-      "description": "Template Items (IN203000)"
+      "description": "(IN203000)"
     },
     {
       "name": "TimeEntry",
@@ -101637,7 +101018,7 @@
     },
     {
       "name": "WorkLocation",
-      "description": "Work Locations (PR101040)"
+      "description": "(PR101040)"
     }
   ]
 }

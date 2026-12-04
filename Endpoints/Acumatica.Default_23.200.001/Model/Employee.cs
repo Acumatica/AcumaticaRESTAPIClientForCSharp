@@ -20,7 +20,7 @@ namespace Acumatica.Default_23_200_001.Model
 
 		#region Fields
 		/// <summary>
-		/// The human-readable identifier of the employee that isspecified by the user or defined by the EMPLOYEE auto-numbering sequence during thecreation of the employee. This field is a natural key, as opposedto the surrogate key BAccountID.
+		/// The human-readable identifier of the employee that isspecified by the user or defined by the EMPLOYEE auto-numbering sequence during thecreation of the employee. This field is a natural key, as opposedto the surrogate key bAccountID.
 		/// <para>DAC Field Name: AcctCD</para>
 		/// <para>DAC: PX.Objects.EP.EPEmployee</para>
 		/// <para>Display Name: Employee ID</para>

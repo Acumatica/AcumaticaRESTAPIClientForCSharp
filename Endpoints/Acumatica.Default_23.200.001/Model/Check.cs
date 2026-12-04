@@ -41,7 +41,7 @@ namespace Acumatica.Default_23_200_001.Model
 		public StringValue? ReferenceNbr { get; set; }
 
 		/// <summary>
-		/// Status of the document. The field is calculated based on the values of status flag. It can't be changed directly.The fields tht determine status of a document are: Hold, Released, Voided, Scheduled, Prebooked, Printed
+		/// Status of the document. The field is calculated based on the values of status flag. It can't be changed directly.The fields tht determine status of a document are: hold, released, voided, Scheduled, Prebooked, Printed
 		/// <para>DAC: PX.Objects.AP.APPayment</para>
 		/// <para>SQL Type: char(1)</para>
 		/// </summary>
@@ -114,7 +114,7 @@ namespace Acumatica.Default_23_200_001.Model
 		public StringValue? Description { get; set; }
 
 		/// <summary>
-		/// The total payment amount that should be applied to the documents.(Presented in the currency of the document, see CuryID)
+		/// The total payment amount that should be applied to the documents.(Presented in the currency of the document, see curyID)
 		/// <para>DAC Field Name: CuryOrigDocAmt</para>
 		/// <para>DAC: PX.Objects.AP.APPayment</para>
 		/// <para>Display Name: Payment Amount</para>
@@ -123,7 +123,7 @@ namespace Acumatica.Default_23_200_001.Model
 		public DecimalValue? PaymentAmount { get; set; }
 
 		/// <summary>
-		/// The balance that has not been applied. This will be a nonzero value if the payment amount is not equal to a document’s total amount.Checks shall always have a zero unapplied balance.(Presented in the currency of the document, see CuryID)
+		/// The balance that has not been applied. This will be a nonzero value if the payment amount is not equal to a document’s total amount.Checks shall always have a zero unapplied balance.(Presented in the currency of the document, see curyID)
 		/// <para>DAC Field Name: CuryUnappliedBal</para>
 		/// <para>DAC: PX.Objects.AP.APPayment</para>
 		/// <para>Display Name: Unapplied Balance</para>
