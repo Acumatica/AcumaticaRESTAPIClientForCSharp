@@ -1,0 +1,65 @@
+using System;
+using System.Collections.Generic;
+using System.Runtime.Serialization;
+
+using Newtonsoft.Json;
+
+using Acumatica.RESTClient.Client;
+using Acumatica.RESTClient.ContractBasedApi;
+using Acumatica.RESTClient.ContractBasedApi.Model;
+
+namespace Acumatica.Default_27_100_001.Model
+{
+	/// <summary>
+	/// Corresponds to the screen <c>CS207510</c> in the Acumatica ERP
+	/// <para>Key Fields: ZoneID</para>
+	/// </summary>
+	[DataContract]
+	public class ShippingZones : Entity, ITopLevelEntity
+	{
+
+		#region Fields
+		/// <summary>
+		/// <para>DAC: PX.Objects.CS.ShippingZone</para>
+		/// <para>Display Name: Zone ID</para>
+		/// <para>SQL Type: nvarchar(15)</para>
+		/// Key Field
+		/// </summary>
+		[DataMember(Name="ZoneID", EmitDefaultValue=false)]
+		public StringValue? ZoneID { get; set; }
+
+		/// <summary>
+		/// <para>DAC: PX.Objects.CS.ShippingZone</para>
+		/// <para>SQL Type: nvarchar(255)</para>
+		/// </summary>
+		[DataMember(Name="Description", EmitDefaultValue=false)]
+		public StringValue? Description { get; set; }
+
+		#endregion
+
+		protected override string GetDebuggerDisplay()
+		{
+			return $"{nameof(ShippingZones)} - \"{ZoneID}\"";
+		}
+
+		/// <summary>
+		/// Names that can be passed in the <c>$expand</c> parameter.
+		/// <para>This endpoint uses system contract 5, where a nested entity is expanded
+		/// as <c>Parent($expand=Child)</c> rather than <c>Parent/Child</c>, so only the names
+		/// that can be expanded directly on this entity are listed here. Use the nested
+		/// entity's own <c>Expand</c> class for the inner names.</para>
+		/// </summary>
+		public static class Expand
+		{
+			public const string Files = "Files";
+			public const string Translations = "Translations";
+
+			//Intentionally excluded
+			//public const string All = "Files,Translations";
+		}
+		public virtual string GetEndpointPath()
+		{
+			return "entity/Default/27.100.001";
+		}
+	}
+}

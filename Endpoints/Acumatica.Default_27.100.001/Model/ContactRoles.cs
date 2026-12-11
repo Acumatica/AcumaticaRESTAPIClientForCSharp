@@ -1,0 +1,47 @@
+using System;
+using System.Collections.Generic;
+using System.Runtime.Serialization;
+
+using Newtonsoft.Json;
+
+using Acumatica.RESTClient.Client;
+using Acumatica.RESTClient.ContractBasedApi;
+using Acumatica.RESTClient.ContractBasedApi.Model;
+
+namespace Acumatica.Default_27_100_001.Model
+{
+	[DataContract]
+	public class ContactRoles : Entity
+	{
+
+		#region Fields
+		[DataMember(Name="RoleDescription", EmitDefaultValue=false)]
+		public StringValue? RoleDescription { get; set; }
+
+		[DataMember(Name="RoleName", EmitDefaultValue=false)]
+		public StringValue? RoleName { get; set; }
+
+		[DataMember(Name="Selected", EmitDefaultValue=false)]
+		public BooleanValue? Selected { get; set; }
+
+		[DataMember(Name="UserType", EmitDefaultValue=false)]
+		public IntValue? UserType { get; set; }
+
+		#endregion
+
+		/// <summary>
+		/// Names that can be passed in the <c>$expand</c> parameter.
+		/// <para>This endpoint uses system contract 5, where a nested entity is expanded
+		/// as <c>Parent($expand=Child)</c> rather than <c>Parent/Child</c>, so only the names
+		/// that can be expanded directly on this entity are listed here. Use the nested
+		/// entity's own <c>Expand</c> class for the inner names.</para>
+		/// </summary>
+		public static class Expand
+		{
+			public const string Files = "Files";
+
+			//Intentionally excluded
+			//public const string All = "Files";
+		}
+	}
+}

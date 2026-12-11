@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.0.31903.59
+# Visual Studio Version 18
+VisualStudioVersion = 18.10.12224.181 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Acumatica.RESTClient", "Acumatica.RESTClient\Acumatica.RESTClient.csproj", "{25008D3F-3D78-4BB9-B14B-0A792AE97892}"
 EndProject
@@ -68,6 +68,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Acumatica.eCommerce_26.200.001", "Endpoints\Acumatica.eCommerce_26.200.001\Acumatica.eCommerce_26.200.001.csproj", "{B5D52724-C08D-42C4-FF0C-4516D084FD82}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Acumatica.RESTClient.NonProductionLogin", "Acumatica.RESTClient.NonProductionLogin\Acumatica.RESTClient.NonProductionLogin.csproj", "{7BB75118-0D0E-424A-B664-02260124ACCB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Acumatica.Default_27.100.001", "Endpoints\Acumatica.Default_27.100.001\Acumatica.Default_27.100.001.csproj", "{3E94849C-D6F3-CABB-1A8C-A51304567DFD}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -451,6 +453,18 @@ Global
 		{7BB75118-0D0E-424A-B664-02260124ACCB}.Release|x64.Build.0 = Release|Any CPU
 		{7BB75118-0D0E-424A-B664-02260124ACCB}.Release|x86.ActiveCfg = Release|Any CPU
 		{7BB75118-0D0E-424A-B664-02260124ACCB}.Release|x86.Build.0 = Release|Any CPU
+		{3E94849C-D6F3-CABB-1A8C-A51304567DFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E94849C-D6F3-CABB-1A8C-A51304567DFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E94849C-D6F3-CABB-1A8C-A51304567DFD}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{3E94849C-D6F3-CABB-1A8C-A51304567DFD}.Debug|x64.Build.0 = Debug|Any CPU
+		{3E94849C-D6F3-CABB-1A8C-A51304567DFD}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{3E94849C-D6F3-CABB-1A8C-A51304567DFD}.Debug|x86.Build.0 = Debug|Any CPU
+		{3E94849C-D6F3-CABB-1A8C-A51304567DFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E94849C-D6F3-CABB-1A8C-A51304567DFD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3E94849C-D6F3-CABB-1A8C-A51304567DFD}.Release|x64.ActiveCfg = Release|Any CPU
+		{3E94849C-D6F3-CABB-1A8C-A51304567DFD}.Release|x64.Build.0 = Release|Any CPU
+		{3E94849C-D6F3-CABB-1A8C-A51304567DFD}.Release|x86.ActiveCfg = Release|Any CPU
+		{3E94849C-D6F3-CABB-1A8C-A51304567DFD}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -480,6 +494,7 @@ Global
 		{C2377D95-E2DB-635D-3B40-FA8FA8346E32} = {F0B2BD45-79AE-43AF-B737-3018CD95C6E3}
 		{77711999-1B41-AFB3-48A4-2276514314CE} = {F0B2BD45-79AE-43AF-B737-3018CD95C6E3}
 		{B5D52724-C08D-42C4-FF0C-4516D084FD82} = {F0B2BD45-79AE-43AF-B737-3018CD95C6E3}
+		{3E94849C-D6F3-CABB-1A8C-A51304567DFD} = {F0B2BD45-79AE-43AF-B737-3018CD95C6E3}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {A3A45447-0EDA-45D2-94CE-C3BFFBFE2717}

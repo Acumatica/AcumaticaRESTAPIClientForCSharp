@@ -1,0 +1,66 @@
+using System;
+using System.Collections.Generic;
+using System.Runtime.Serialization;
+
+using Newtonsoft.Json;
+
+using Acumatica.RESTClient.Client;
+using Acumatica.RESTClient.ContractBasedApi;
+using Acumatica.RESTClient.ContractBasedApi.Model;
+
+namespace Acumatica.Default_27_100_001.Model
+{
+	[DataContract]
+	public class WCCCodeRateDetail : Entity
+	{
+
+		#region Fields
+		[DataMember(Name="Active", EmitDefaultValue=false)]
+		public GuidValue? Active { get; set; }
+
+		[DataMember(Name="BenefitRate", EmitDefaultValue=false)]
+		public DecimalValue? BenefitRate { get; set; }
+
+		[DataMember(Name="Branch", EmitDefaultValue=false)]
+		public StringValue? Branch { get; set; }
+
+		[DataMember(Name="DeductionRate", EmitDefaultValue=false)]
+		public DecimalValue? DeductionRate { get; set; }
+
+		[DataMember(Name="Description", EmitDefaultValue=false)]
+		public StringValue? Description { get; set; }
+
+		[DataMember(Name="EffectiveDate", EmitDefaultValue=false)]
+		public DateTimeValue? EffectiveDate { get; set; }
+
+		[DataMember(Name="LastModifiedDateTime", EmitDefaultValue=false)]
+		public DateTimeValue? LastModifiedDateTime { get; set; }
+
+		[DataMember(Name="WCCCode", EmitDefaultValue=false)]
+		public StringValue? WCCCode { get; set; }
+
+		#endregion
+
+		#region Details
+		[DataMember(Name="WCCCodeMaxInsurableWages", EmitDefaultValue=false)]
+		public List<WCCCodeMaxInsurableWageDetail>? WCCCodeMaxInsurableWages { get; set; }
+
+		#endregion
+
+		/// <summary>
+		/// Names that can be passed in the <c>$expand</c> parameter.
+		/// <para>This endpoint uses system contract 5, where a nested entity is expanded
+		/// as <c>Parent($expand=Child)</c> rather than <c>Parent/Child</c>, so only the names
+		/// that can be expanded directly on this entity are listed here. Use the nested
+		/// entity's own <c>Expand</c> class for the inner names.</para>
+		/// </summary>
+		public static class Expand
+		{
+			public const string Files = "Files";
+			public const string WCCCodeMaxInsurableWages = "WCCCodeMaxInsurableWages";
+
+			//Intentionally excluded
+			//public const string All = "Files,WCCCodeMaxInsurableWages";
+		}
+	}
+}

@@ -1,0 +1,24 @@
+using System;
+using System.Collections.Generic;
+using System.Runtime.Serialization;
+
+using Newtonsoft.Json;
+
+using Acumatica.RESTClient.Client;
+using Acumatica.RESTClient.ContractBasedApi;
+using Acumatica.RESTClient.ContractBasedApi.Model;
+
+namespace Acumatica.Default_27_100_001.Model
+{
+	[DataContract]
+	public class ItemPriceClassesDetails : Entity
+	{
+
+		#region Fields
+		[DataMember(Name="PriceClassID", EmitDefaultValue=false)]
+		public StringValue? PriceClassID { get; set; }
+
+		#endregion
+
+	}
+}
